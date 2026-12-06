@@ -1,1 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sakari J. Lintula</title>
+  <meta name="description" content="Sakari J. Lintula — Department of Psychology, University of Helsinki. Statistical models of psychopathology.">
+  <meta name="author" content="Sakari J. Lintula">
+  <style>
+    :root {
+      --bg: #ffffff;
+      --text: #14171c;
+      --muted: #5b6370;
+      --rule: #d5d9df;
+      --link: #1f4e8c;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0e1116;
+        --text: #e3e7ed;
+        --muted: #9aa3b0;
+        --rule: #2a3038;
+        --link: #8db4ea;
+      }
+    }
 
+    * { box-sizing: border-box; }
+
+    html { -webkit-text-size-adjust: 100%; }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      font-size: 1.0625rem;
+      line-height: 1.7;
+    }
+
+    main {
+      max-width: 40rem;
+      margin: 0 auto;
+      padding: 7rem 1.75rem 6rem;
+    }
+
+    h1 {
+      font-size: 1.75rem;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+      margin: 0 0 0.35rem;
+    }
+
+    .tagline {
+      color: var(--muted);
+      margin: 0;
+    }
+
+    h2 {
+      font-size: 1.0625rem;
+      font-weight: 600;
+      margin: 0 0 1.25rem;
+    }
+
+    p { margin: 0 0 1.25rem; }
+    p:last-child { margin-bottom: 0; }
+
+    hr {
+      border: 0;
+      border-top: 1px solid var(--rule);
+      margin: 3.5rem 0;
+    }
+
+    a {
+      color: var(--link);
+      text-decoration: none;
+    }
+    a:hover { text-decoration: underline; text-underline-offset: 0.2em; }
+
+    .publication .title { font-weight: 500; }
+    .publication .meta { color: var(--muted); }
+
+    dl { margin: 0; }
+    dt { font-weight: 500; margin: 0 0 0.2rem; }
+    dd {
+      margin: 0 0 1.5rem;
+      color: var(--muted);
+    }
+    dd:last-child { margin-bottom: 0; }
+    .label {
+      font-size: 0.85rem;
+      font-weight: normal;
+      color: var(--muted);
+      margin-left: 0.35rem;
+    }
+
+    ul.links {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+    ul.links li { margin: 0 0 0.4rem; }
+    ul.links .key {
+      display: inline-block;
+      min-width: 4.5rem;
+      color: var(--muted);
+    }
+
+    @media (max-width: 480px) {
+      main { padding-top: 4rem; }
+      hr { margin: 2.75rem 0; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+
+    <header>
+      <h1>Sakari J. Lintula</h1>
+      <p class="tagline">Department of Psychology, University of Helsinki</p>
+    </header>
+
+    <hr>
+
+    <section aria-labelledby="publication">
+      <h2 id="publication">Selected publication</h2>
+      <p class="publication">
+        Lintula, S. J., Tammilehto, J., Saarni, S. E., &amp; Rosenström, T. (2026).
+        <a class="title" href="https://www.cambridge.org/core/journals/psychometrika/article/statistical-distinguishability-of-psychopathology-symptom-network-and-common-factor-models-in-longitudinal-data/30E76EEAFDD036D0FFC5A7141BC40A3C">Statistical distinguishability of psychopathology symptom network and common factor models in longitudinal data</a>.
+        <span class="meta"><em>Psychometrika</em>, Cambridge University Press.
+        doi:&nbsp;<a href="https://doi.org/10.1017/psy.2026.10158">10.1017/psy.2026.10158</a></span>
+      </p>
+    </section>
+
+    <hr>
+
+    <section aria-labelledby="about">
+      <h2 id="about">About</h2>
+      <p>
+        My research focuses on statistical models of psychopathology. I am
+        affiliated with the University of Helsinki and Helsinki University
+        Hospital (HUS).
+      </p>
+      <p>
+        My interest is in statistical modelling of mental health. I use formal
+        analysis of existing ideas, presented as statistical models, combined with
+        empirical application to further understanding of what constitutes major
+        mental health problems.
+      </p>
+      <p>
+        In recent work, I have formally analysed two distinct accounts of why
+        symptoms of mental disorders occur together: one in which symptoms interact
+        with each other, and one in which they share an underlying cause. Knowing
+        when such accounts can be told apart in data helps us understand how mental
+        health problems develop over time.
+      </p>
+    </section>
+
+    <hr>
+
+    <section aria-labelledby="ideas">
+      <h2 id="ideas">Ideas I work with</h2>
+      <dl>
+        <dt>Formal analysis of psychopathology models</dt>
+        <dd>Deriving what competing models of mental disorders imply, and when
+          data can distinguish between them.</dd>
+
+        <dt>Singular value decompositions of model-implied cross-covariances</dt>
+        <dd>Summarising how symptoms co-vary across time, and whether a single,
+          stable dimension runs through them.</dd>
+
+        <dt>Fisher information</dt>
+        <dd>A classical quantity from statistics and item response theory that
+          describes how precisely a person can be located on a severity scale,
+          and what distinguishes one location on that scale from another.</dd>
+
+        <dt>Non-Gaussian statistics for causal modelling<span class="label">(future direction)</span></dt>
+        <dd>Using the non-normal shape of psychopathology to learn about causal
+          structure that normal-distribution models leave ambiguous.</dd>
+      </dl>
+    </section>
+
+    <hr>
+
+    <section aria-labelledby="contact">
+      <h2 id="contact">Contact</h2>
+      <ul class="links">
+        <li><span class="key">ORCID</span><a href="https://orcid.org/0000-0002-1265-7734">0000-0002-1265-7734</a></li>
+        <li><span class="key">Email</span><span id="email">lintula9 [at] proton [dot] me</span></li>
+      </ul>
+    </section>
+
+  </main>
+
+  <script>
+    // Assemble the email address in the browser so simple scrapers don't find it in the HTML.
+    (function () {
+      var user = "lintula9", domain = "proton.me";
+      var el = document.getElementById("email");
+      if (!el) return;
+      var a = document.createElement("a");
+      a.href = "mailto:" + user + "@" + domain;
+      a.textContent = user + "@" + domain;
+      el.replaceChildren(a);
+    })();
+  </script>
+</body>
+</html>
